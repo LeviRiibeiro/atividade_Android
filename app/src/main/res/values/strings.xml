@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Atividade Android Studio</string>
+    <string name="titulo_second">Second - Cidade</string>
+    <string name="titulo_third">Third - Cor favorita</string>
+
+    <!-- Home -->
+    <string name="titulo_home">Tela inicial</string>
+    <string name="hint_nome">Digite seu nome</string>
+    <string name="botao_abrir_second">Abrir Second (cidade)</string>
+    <string name="botao_abrir_third">Abrir Third (cor)</string>
+    <string name="rotulo_resposta_second">Resposta da Second (startActivity):</string>
+    <string name="rotulo_resposta_third">Resposta da Third (launcher):</string>
+    <string name="aguardando_cidade">Nenhuma cidade recebida ainda</string>
+    <string name="aguardando_cor">Nenhuma cor recebida ainda</string>
+    <string name="cidade_recebida">Cidade: %1$s</string>
+    <string name="cor_recebida">Cor favorita: %1$s</string>
+    <string name="nenhuma_cor">Nenhuma cor escolhida</string>
+    <string name="erro_nome_vazio">Digite o nome antes de continuar</string>
+
+    <!-- Second e Third -->
+    <string name="saudacao">Olá, %1$s!</string>
+    <string name="visitante">visitante</string>
+    <string name="hint_cidade">Digite sua cidade</string>
+    <string name="botao_enviar_cidade">Enviar cidade para a Home</string>
+    <string name="erro_cidade_vazia">Digite uma cidade</string>
+    <string name="hint_cor">Digite sua cor favorita</string>
+    <string name="botao_devolver_cor">Devolver cor para a Home</string>
+    <string name="erro_cor_vazia">Digite uma cor</string>
+</resources>
