@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AtividadeAndroid">
+
+        <!-- Home: tela inicial do app (launcher do sistema) -->
+        <!-- singleTop: quando a Second chama startActivity com SINGLE_TOP + CLEAR_TOP,
+             a mesma instância da Home é reaproveitada e recebe os dados em onNewIntent -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Second: devolve a cidade abrindo a Home de novo com startActivity -->
+        <activity
+            android:name=".SecondActivity"
+            android:exported="false"
+            android:label="@string/titulo_second"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- Third: devolve a cor com setResult + finish (aberta por launcher) -->
+        <activity
+            android:name=".ThirdActivity"
+            android:exported="false"
+            android:label="@string/titulo_third"
+            android:parentActivityName=".MainActivity" />
+
+    </application>
+
+</manifest>
